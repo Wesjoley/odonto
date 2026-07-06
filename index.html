@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Odontológica Local - Odonto Sorriso Premium</title>
+    <meta name="description" content="Transforme o Seu Sorriso Hoje Mesmo no Grajaú! Tratamentos Modernos, Sem Dor e que Cabem no Seu Bolso.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#00A8CC',
+                            DEFAULT: '#008ba8',
+                            dark: '#006c83',
+                        },
+                        whatsapp: {
+                            DEFAULT: '#25D366',
+                            hover: '#1ebe57',
+                        },
+                        graphite: '#333333',
+                        ice: '#f8fafc', // Fundo gelo bem limpo
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS Externo -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans pb-24 selection:bg-brand-light selection:text-white">
+
+    <!-- 1. HEADER (Topo Mobile Dinâmico) -->
+    <header class="fixed top-0 w-full bg-white shadow-sm z-50 border-b border-gray-100">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center max-w-md md:max-w-4xl">
+            <!-- Logo / Nome -->
+            <div class="flex items-center gap-2">
+                <!-- Ícone de Dente -->
+                <div class="bg-brand-light/10 p-1.5 rounded-lg">
+                    <svg class="w-6 h-6 text-brand-light" fill="currentColor" viewBox="0 0 24 24"><path d="M12,2C8.5,2 6,4.5 6,8C6,10.5 7.5,12 8.5,13.5C9.5,15 10.5,18 10.5,20C10.5,21.1 11.4,22 12.5,22H13.5C14.6,22 15.5,21.1 15.5,20C15.5,18 16.5,15 17.5,13.5C18.5,12 20,10.5 20,8C20,4.5 17.5,2 14,2H12M12,4H14C16.2,4 18,5.8 18,8C18,9.8 16.8,11.1 16,12.2C15.1,13.4 13.5,15.8 13.5,20H12.5C12.5,15.8 10.9,13.4 10,12.2C9.2,11.1 8,9.8 8,8C8,5.8 9.8,4 12,4Z" /></svg>
+                </div>
+                <div class="leading-tight">
+                    <span class="font-extrabold text-[15px] text-graphite tracking-tight block">Odonto Sorriso</span>
+                    <span class="text-brand-light text-[11px] font-bold uppercase tracking-wider block">Premium</span>
+                </div>
+            </div>
+            
+            <!-- Botão WhatsApp Header -->
+            <a href="https://api.whatsapp.com/send?phone=5511999999999" target="_blank" rel="noopener" 
+               class="bg-whatsapp hover:bg-whatsapp-hover text-white text-[13px] font-bold py-2 px-3 rounded-full flex items-center gap-1.5 shadow-md shadow-whatsapp/30 transition-transform active:scale-95">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.12 13.55 13.58 14.11 13.42 14.26C13.26 14.41 13.1 14.43 12.85 14.31C12.6 14.18 11.8 13.92 10.85 13.07C10.1 12.4 9.59 11.58 9.44 11.33C9.28 11.08 9.42 10.94 9.54 10.82C9.66 10.7 9.8 10.53 9.92 10.39C10.05 10.25 10.09 10.14 10.17 9.96C10.25 9.78 10.21 9.62 10.15 9.5C10.09 9.38 9.58 8.12 9.37 7.62C9.17 7.14 8.96 7.18 8.81 7.18C8.68 7.18 8.53 7.33 8.53 7.33Z" /></svg>
+                Chamar no Zap
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Seção de Abertura) -->
+    <section class="mt-16 pt-12 pb-14 px-5 bg-white text-center rounded-b-[2.5rem] shadow-[0_10px_40px_-15px_rgba(0,168,204,0.15)] max-w-md mx-auto md:max-w-4xl relative overflow-hidden animate-on-scroll">
+        <!-- Elementos decorativos de fundo -->
+        <div class="absolute top-0 right-0 -mr-16 -mt-16 w-40 h-40 rounded-full bg-brand-light opacity-5"></div>
+        <div class="absolute bottom-0 left-0 -ml-12 -mb-12 w-32 h-32 rounded-full bg-brand-light opacity-10"></div>
+        
+        <div class="inline-block bg-brand-light/10 text-brand-light font-bold text-xs px-3 py-1 rounded-full mb-4 relative z-10">
+            🌟 A Clínica Mais Bem Avaliada da Região
+        </div>
+
+        <h1 class="text-[28px] md:text-4xl font-extrabold leading-tight mb-4 text-graphite relative z-10">
+            Transforme o Seu Sorriso Hoje Mesmo no <span class="text-brand-light">Grajaú!</span>
+        </h1>
+        
+        <p class="text-[15px] text-gray-600 mb-8 px-1 relative z-10 leading-relaxed font-medium">
+            Tratamentos Modernos, Sem Dor e que Cabem no Seu Bolso. Aparelhos, Implantes, Clareamento e Odontologia Geral. Agende uma avaliação com nossos especialistas bem pertinho de você.
+        </p>
+        
+        <!-- CTA Principal: Botão GIGANTE -->
+        <a href="#agendar" class="block w-full max-w-[340px] mx-auto bg-whatsapp hover:bg-whatsapp-hover text-white text-[16px] font-extrabold py-5 rounded-2xl shadow-[0_8px_25px_-5px_rgba(37,211,102,0.5)] transition-all transform active:scale-[0.98] animate-pulse-fast relative z-10">
+            <div class="flex items-center justify-center gap-2">
+                <span class="text-2xl drop-shadow-md">🟢</span>
+                <span class="tracking-wide">MARCAR AVALIAÇÃO VIA WHATSAPP</span>
+            </div>
+        </a>
+    </section>
+
+    <!-- 3. CARROSSEL DE IMAGENS INTERATIVO -->
+    <section class="pt-10 pb-6 px-4 max-w-md mx-auto md:max-w-4xl animate-on-scroll delay-100">
+        <div class="flex items-center gap-2 justify-center mb-5">
+            <svg class="w-6 h-6 text-brand-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+            <h2 class="text-xl font-extrabold text-graphite tracking-tight">Nossa Estrutura</h2>
+        </div>
+        
+        <div class="bg-white p-2 rounded-2xl shadow-sm border border-gray-100 relative">
+            <div class="carousel-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Slide 1 -->
+                    <div class="carousel-slide relative">
+                        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80" alt="Consultório Odontológico Moderno" loading="lazy">
+                        <div class="absolute bottom-2 left-3 right-3 bg-white/95 backdrop-blur-sm rounded-lg p-2 text-center shadow-sm">
+                            <p class="text-sm font-bold text-graphite">Consultório moderno e confortável</p>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-slide relative">
+                        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80" alt="Equipamentos de última geração" loading="lazy">
+                        <div class="absolute bottom-2 left-3 right-3 bg-white/95 backdrop-blur-sm rounded-lg p-2 text-center shadow-sm">
+                            <p class="text-sm font-bold text-graphite">Tecnologia para tratamentos sem dor</p>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-slide relative">
+                        <img src="https://images.unsplash.com/photo-1600170014798-100234a02298?auto=format&fit=crop&w=800&q=80" alt="Sorriso perfeito de paciente" loading="lazy">
+                        <div class="absolute bottom-2 left-3 right-3 bg-white/95 backdrop-blur-sm rounded-lg p-2 text-center shadow-sm">
+                            <p class="text-sm font-bold text-graphite">Resultados que transformam vidas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Controles do Carrossel (Setas) -->
+            <button id="prevBtn" class="absolute left-4 top-[45%] -translate-y-1/2 bg-white/90 w-9 h-9 rounded-full flex items-center justify-center shadow-md text-brand-light hover:text-white hover:bg-brand-light transition-colors focus:outline-none z-10">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <button id="nextBtn" class="absolute right-4 top-[45%] -translate-y-1/2 bg-white/90 w-9 h-9 rounded-full flex items-center justify-center shadow-md text-brand-light hover:text-white hover:bg-brand-light transition-colors focus:outline-none z-10">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+            
+            <!-- Indicadores (Pontinhos) -->
+            <div class="flex justify-center gap-2 mt-4 pb-2" id="carouselDots">
+                <button class="w-2.5 h-2.5 rounded-full bg-brand-light transition-colors focus:outline-none" data-index="0" aria-label="Slide 1"></button>
+                <button class="w-2.5 h-2.5 rounded-full bg-gray-200 hover:bg-gray-300 transition-colors focus:outline-none" data-index="1" aria-label="Slide 2"></button>
+                <button class="w-2.5 h-2.5 rounded-full bg-gray-200 hover:bg-gray-300 transition-colors focus:outline-none" data-index="2" aria-label="Slide 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. VITRINE DE TRATAMENTOS MAIS PROCURADOS -->
+    <section class="py-8 px-4 max-w-md mx-auto md:max-w-4xl animate-on-scroll delay-200">
+        <div class="text-center mb-6">
+            <h2 class="text-2xl font-extrabold text-graphite mb-2">Tratamentos Especializados</h2>
+            <p class="text-[14px] text-gray-500 font-medium">Toque no serviço desejado para agendar rápido.</p>
+        </div>
+        
+        <!-- Grade Vertical / Responsiva -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            
+            <!-- Item 1 -->
+            <div class="treatment-card bg-white border border-gray-100 rounded-[1.25rem] p-3 flex items-center gap-4 cursor-pointer shadow-sm relative overflow-hidden" 
+                 data-treatment="Aparelhos Estéticos e Convencionais" role="button" tabindex="0">
+                <div class="w-20 h-20 shrink-0 rounded-xl overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1598256989800-fea5ce51426c?auto=format&fit=crop&w=200&q=80" alt="Aparelho Ortodôntico" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-1 py-1">
+                    <h3 class="font-bold text-[15px] text-graphite leading-tight mb-2 pr-2">Aparelhos Estéticos e Convencionais</h3>
+                    <button class="text-brand-light text-[12px] font-bold py-1.5 px-4 bg-brand-light/10 rounded-full w-max flex items-center gap-1 active:bg-brand-light active:text-white transition-colors">
+                        Tenho Interesse
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="treatment-card bg-white border border-gray-100 rounded-[1.25rem] p-3 flex items-center gap-4 cursor-pointer shadow-sm relative overflow-hidden" 
+                 data-treatment="Implantes e Próteses Dentárias" role="button" tabindex="0">
+                <div class="w-20 h-20 shrink-0 rounded-xl overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=200&q=80" alt="Implante Dentário" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-1 py-1">
+                    <h3 class="font-bold text-[15px] text-graphite leading-tight mb-2 pr-2">Implantes e Próteses Dentárias</h3>
+                    <button class="text-brand-light text-[12px] font-bold py-1.5 px-4 bg-brand-light/10 rounded-full w-max flex items-center gap-1 active:bg-brand-light active:text-white transition-colors">
+                        Tenho Interesse
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="treatment-card bg-white border border-gray-100 rounded-[1.25rem] p-3 flex items-center gap-4 cursor-pointer shadow-sm relative overflow-hidden" 
+                 data-treatment="Clareamento e Lentes de Contato" role="button" tabindex="0">
+                <div class="w-20 h-20 shrink-0 rounded-xl overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1536849460588-69f476c98bfc?auto=format&fit=crop&w=200&q=80" alt="Sorriso Branco - Clareamento" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-1 py-1">
+                    <h3 class="font-bold text-[15px] text-graphite leading-tight mb-2 pr-2">Clareamento e Lentes de Contato</h3>
+                    <button class="text-brand-light text-[12px] font-bold py-1.5 px-4 bg-brand-light/10 rounded-full w-max flex items-center gap-1 active:bg-brand-light active:text-white transition-colors">
+                        Tenho Interesse
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="treatment-card bg-white border border-gray-100 rounded-[1.25rem] p-3 flex items-center gap-4 cursor-pointer shadow-sm relative overflow-hidden" 
+                 data-treatment="Canais, Extrações e Limpeza Geral" role="button" tabindex="0">
+                <div class="w-20 h-20 shrink-0 rounded-xl overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=200&q=80" alt="Proteção e Cuidado Odontológico" class="w-full h-full object-cover">
+                </div>
+                <div class="flex-1 py-1">
+                    <h3 class="font-bold text-[15px] text-graphite leading-tight mb-2 pr-2">Canais, Extrações e Limpeza Geral</h3>
+                    <button class="text-brand-light text-[12px] font-bold py-1.5 px-4 bg-brand-light/10 rounded-full w-max flex items-center gap-1 active:bg-brand-light active:text-white transition-colors">
+                        Tenho Interesse
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 5. LOCALIZAÇÃO EXATA -->
+    <section class="py-4 px-4 max-w-md mx-auto md:max-w-4xl">
+        <div class="bg-gradient-to-br from-brand-light/10 to-transparent border border-brand-light/20 rounded-2xl p-4 flex gap-4 items-center shadow-sm">
+            <div class="bg-brand-light text-white p-3 rounded-full shadow-md shrink-0">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            </div>
+            <div>
+                <h4 class="font-extrabold text-graphite mb-0.5 text-[15px]">📍 Onde estamos:</h4>
+                <p class="text-[13px] text-gray-700 leading-snug">
+                    Avenida Senador Teotônio Vilela, próximo ao Habib's. <br>
+                    <span class="text-[12px] text-brand-dark font-semibold mt-1 inline-block bg-white/50 px-2 py-0.5 rounded">Fácil acesso de ônibus e carro, com estacionamento na frente.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FORMULÁRIO DE CONTATO DIRETO -->
+    <section id="agendar" class="py-8 px-4 max-w-md mx-auto md:max-w-4xl relative animate-on-scroll delay-300">
+        <div class="bg-white p-6 md:p-8 rounded-[2rem] shadow-[0_15px_50px_-12px_rgba(0,0,0,0.1)] border-t-[5px] border-whatsapp">
+            
+            <div class="text-center mb-6">
+                <div class="inline-flex items-center justify-center w-12 h-12 bg-whatsapp/10 text-whatsapp rounded-full mb-3">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.12 13.55 13.58 14.11 13.42 14.26C13.26 14.41 13.1 14.43 12.85 14.31C12.6 14.18 11.8 13.92 10.85 13.07C10.1 12.4 9.59 11.58 9.44 11.33C9.28 11.08 9.42 10.94 9.54 10.82C9.66 10.7 9.8 10.53 9.92 10.39C10.05 10.25 10.09 10.14 10.17 9.96C10.25 9.78 10.21 9.62 10.15 9.5C10.09 9.38 9.58 8.12 9.37 7.62C9.17 7.14 8.96 7.18 8.81 7.18C8.68 7.18 8.53 7.33 8.53 7.33Z" /></svg>
+                </div>
+                <h2 class="text-[22px] font-extrabold text-graphite mb-1">Agende sua Avaliação</h2>
+                <p class="text-[14px] text-gray-500 font-medium">Preencha abaixo, é rápido, fácil e seguro.</p>
+            </div>
+            
+            <form id="contactForm" class="flex flex-col gap-5">
+                
+                <div class="flex flex-col relative">
+                    <label for="nome" class="text-[13px] font-bold text-graphite mb-1.5 ml-1">Seu Nome Completo *</label>
+                    <input type="text" id="nome" placeholder="Ex: Maria da Silva" required
+                        class="w-full px-4 py-4 bg-gray-50 border border-gray-200 rounded-xl text-[16px] text-graphite font-medium placeholder-gray-400 focus:bg-white focus:outline-none focus:border-brand-light focus:ring-2 focus:ring-brand-light/20 transition-all shadow-sm">
+                </div>
+
+                <div class="flex flex-col relative">
+                    <label for="tratamento" class="text-[13px] font-bold text-graphite mb-1.5 ml-1">Qual tratamento deseja? *</label>
+                    <div class="relative">
+                        <select id="tratamento" required
+                            class="w-full px-4 py-4 bg-gray-50 border border-gray-200 rounded-xl text-[16px] text-graphite font-medium focus:bg-white focus:outline-none focus:border-brand-light focus:ring-2 focus:ring-brand-light/20 transition-all shadow-sm appearance-none pr-10">
+                            <option value="" disabled selected>Selecione uma opção...</option>
+                            <option value="Aparelhos Estéticos e Convencionais">Aparelhos Estéticos e Convencionais</option>
+                            <option value="Implantes e Próteses Dentárias">Implantes e Próteses Dentárias</option>
+                            <option value="Clareamento e Lentes de Contato">Clareamento e Lentes de Contato</option>
+                            <option value="Canais, Extrações e Limpeza Geral">Canais, Extrações e Limpeza Geral</option>
+                            <option value="Apenas uma avaliação geral / Não sei">Apenas uma avaliação geral / Não sei</option>
+                        </select>
+                        <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-500">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full bg-whatsapp hover:bg-whatsapp-hover text-white text-[16px] font-extrabold py-5 mt-3 rounded-xl shadow-[0_8px_20px_-6px_rgba(37,211,102,0.6)] transition-all transform active:scale-95 flex items-center justify-center gap-2">
+                    Confirmar e Enviar Dados pelo WhatsApp
+                    <svg class="w-5 h-5 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 7. RODAPÉ (Footer) -->
+    <footer class="bg-graphite text-white pt-10 pb-8 px-4 text-center mt-6">
+        <div class="max-w-md mx-auto md:max-w-4xl">
+            <!-- Selo de Autoridade -->
+            <div class="inline-flex items-center gap-2 bg-white/10 px-4 py-2 rounded-lg mb-6 border border-white/10 backdrop-blur-sm">
+                <svg class="w-6 h-6 text-brand-light" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                <span class="font-extrabold text-[13px] tracking-wide text-white">AMBIENTE ESTERILIZADO E SEGURO</span>
+            </div>
+            
+            <!-- Logo no Footer -->
+            <div class="flex justify-center items-center gap-1.5 mb-4 opacity-80">
+                <svg class="w-5 h-5 text-brand-light" fill="currentColor" viewBox="0 0 24 24"><path d="M12,2C8.5,2 6,4.5 6,8C6,10.5 7.5,12 8.5,13.5C9.5,15 10.5,18 10.5,20C10.5,21.1 11.4,22 12.5,22H13.5C14.6,22 15.5,21.1 15.5,20C15.5,18 16.5,15 17.5,13.5C18.5,12 20,10.5 20,8C20,4.5 17.5,2 14,2H12M12,4H14C16.2,4 18,5.8 18,8C18,9.8 16.8,11.1 16,12.2C15.1,13.4 13.5,15.8 13.5,20H12.5C12.5,15.8 10.9,13.4 10,12.2C9.2,11.1 8,9.8 8,8C8,5.8 9.8,4 12,4Z" /></svg>
+                <span class="font-bold text-[14px]">Odonto Sorriso Premium</span>
+            </div>
+
+            <div class="border-t border-white/10 pt-5 mt-2">
+                <p class="text-[12px] text-gray-400 font-medium mb-1">CRO-SP: 123456 | Responsável Técnico: Dr. Exemplo Silva</p>
+                <p class="text-[11px] text-gray-500">© 2026 Odonto Sorriso Premium. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="https://api.whatsapp.com/send?phone=5511999999999" target="_blank" rel="noopener" 
+       class="fixed bottom-5 right-5 bg-whatsapp hover:bg-whatsapp-hover text-white p-3.5 rounded-full shadow-[0_10px_25px_-5px_rgba(37,211,102,0.5)] z-50 transition-all transform hover:scale-105 active:scale-95 flex items-center justify-center group">
+        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.12 13.55 13.58 14.11 13.42 14.26C13.26 14.41 13.1 14.43 12.85 14.31C12.6 14.18 11.8 13.92 10.85 13.07C10.1 12.4 9.59 11.58 9.44 11.33C9.28 11.08 9.42 10.94 9.54 10.82C9.66 10.7 9.8 10.53 9.92 10.39C10.05 10.25 10.09 10.14 10.17 9.96C10.25 9.78 10.21 9.62 10.15 9.5C10.09 9.38 9.58 8.12 9.37 7.62C9.17 7.14 8.96 7.18 8.81 7.18C8.68 7.18 8.53 7.33 8.53 7.33Z" /></svg>
+        
+        <!-- Tooltip que aparece no Hover (desktop) -->
+        <span class="absolute right-full mr-3 bg-graphite text-white text-[12px] font-bold py-1.5 px-3 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+            Fale conosco!
+        </span>
+    </a>
+
+    <!-- SCRIPTS DE FUNCIONALIDADE (JAVASCRIPT PURO) -->
+    <script src="js/main.js"></script>
+</body>
+</html>

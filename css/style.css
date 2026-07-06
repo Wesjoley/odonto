@@ -1,0 +1,106 @@
+/* Custom Styles for Slider and Specifics */
+html { 
+    scroll-behavior: smooth; 
+    scroll-padding-top: 80px; /* Compensa o header fixo */
+}
+
+body {
+    /* Fundo branco/gelo para transmitir higiene */
+    background-color: #f8fafc;
+    color: #333333;
+    overflow-x: hidden; /* Evita scroll horizontal indesejado */
+}
+
+/* Scrollbar Customizada (Opcional para dar toque premium) */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; 
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #00A8CC; 
+}
+
+/* Animações de Entrada (Scroll) */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Atrasos em cascata para itens dentro da grade */
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+
+/* Carousel Logic CSS */
+.carousel-container {
+    overflow: hidden;
+    position: relative;
+    width: 100%;
+    border-radius: 1rem;
+    touch-action: pan-y; /* Permite scroll vertical normal, captura horizontal no JS */
+}
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    width: 100%;
+    will-change: transform; /* Otimização de performance */
+}
+.carousel-track.is-dragging {
+    transition: none; /* Remove transição durante o arraste */
+    cursor: grabbing;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    flex: 0 0 100%;
+    padding: 0 0.25rem;
+    user-select: none;
+}
+.carousel-slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 0.75rem;
+    pointer-events: none; /* Evita arrastar a imagem em si no desktop */
+}
+
+/* Interactive Cards */
+.treatment-card {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.treatment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+.treatment-card.selected {
+    border: 2px solid #00A8CC;
+    box-shadow: 0 4px 20px rgba(0, 168, 204, 0.25);
+    transform: translateY(-2px) scale(1.02);
+    background-color: #f0fbff; /* Fundo levemente azulado */
+}
+
+/* Validação de Formulário */
+.input-error {
+    border-color: #ef4444 !important; /* Vermelho erro */
+    box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2) !important;
+    animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+@keyframes shake {
+    10%, 90% { transform: translate3d(-1px, 0, 0); }
+    20%, 80% { transform: translate3d(2px, 0, 0); }
+    30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+    40%, 60% { transform: translate3d(4px, 0, 0); }
+}
